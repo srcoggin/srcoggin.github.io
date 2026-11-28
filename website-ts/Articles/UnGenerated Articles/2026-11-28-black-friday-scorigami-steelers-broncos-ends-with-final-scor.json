@@ -1,13 +1,7 @@
 {
   "title": "Black Friday scorigami: Steelers-Broncos ends with final score that's never happened before in NFL history",
-  "category": "general",
+  "category": "draft",
   "sources": [
-    {
-      "name": "Yahoo Sports NFL",
-      "title": "The Steelers vs Broncos final score has never happened in NFL history",
-      "description": "The Steelers vs Broncos final score has never happened in NFL history.",
-      "url": "https://sports.yahoo.com/nfl/articles/steelers-vs-broncos-final-score-234922104.html"
-    },
     {
       "name": "CBS Sports NFL",
       "title": "Black Friday scorigami: Steelers-Broncos ends with final score that&#039;s never happened before in NFL history",
@@ -16,22 +10,22 @@
     }
   ],
   "keywords": [
-    "steelers",
-    "broncos",
-    "final",
-    "score",
-    "never",
-    "happened",
-    "history",
     "black",
     "friday",
     "scorigami",
     "steelersbroncos",
     "ends",
+    "final",
+    "score",
     "that039s",
+    "never",
+    "happened",
+    "history",
+    "broncos",
+    "steelers",
     "combined",
     "make"
   ],
-  "hash": "607b13cc6d76a797",
-  "queuedAt": "2026-11-28T07:46:50.051Z"
+  "hash": "430ddf00ed55c7c0",
+  "queuedAt": "2026-11-28T20:32:16.055Z"
 }

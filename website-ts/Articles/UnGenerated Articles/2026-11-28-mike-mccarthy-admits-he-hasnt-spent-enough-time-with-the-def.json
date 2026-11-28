@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Mike McCarthy admits he hasn't spent enough time with the defense",
-      "description": "McCarthy vows to take a closer look at the situation in the offseason.",
-      "url": "https://sports.yahoo.com/nfl/articles/mike-mccarthy-admits-hasnt-spent-044615309.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Mike McCarthy admits he hasn't spent enough time with the defense",
       "description": "McCarthy vows to take a closer look at the situation in the offseason.",
@@ -32,5 +26,5 @@
     "offseason"
   ],
   "hash": "28704892f8562155",
-  "queuedAt": "2026-11-28T07:46:49.893Z"
+  "queuedAt": "2026-11-28T20:32:17.518Z"
 }

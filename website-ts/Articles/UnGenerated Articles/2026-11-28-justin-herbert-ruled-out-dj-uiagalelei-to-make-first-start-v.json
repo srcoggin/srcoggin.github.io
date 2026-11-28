@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Justin Herbert ruled out, DJ Uiagalelei to make first start vs. Patriots",
-      "description": "It is officially going to be DJ Uiagalelei vs.",
-      "url": "https://sports.yahoo.com/nfl/articles/justin-herbert-ruled-dj-uiagalelei-225237370.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Justin Herbert ruled out, DJ Uiagalelei to make first start vs. Patriots",
       "description": "It is officially going to be DJ Uiagalelei vs.",
@@ -29,5 +23,5 @@
     "going"
   ],
   "hash": "c3f8e5f9f6eeaf14",
-  "queuedAt": "2026-11-28T07:46:49.326Z"
+  "queuedAt": "2026-11-28T20:32:13.542Z"
 }

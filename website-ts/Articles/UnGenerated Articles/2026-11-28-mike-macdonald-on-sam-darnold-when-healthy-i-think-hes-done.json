@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Mike Macdonald on Sam Darnold, when healthy: \"I think he's done a good job\"",
-      "description": "Quarterback Sam Darnold is back as Seattle's starter this week, after missing two games due to quad and rib injuries.",
-      "url": "https://sports.yahoo.com/nfl/articles/mike-macdonald-sam-darnold-healthy-004440846.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Mike Macdonald on Sam Darnold, when healthy: \"I think he's done a good job\"",
       "description": "Quarterback Sam Darnold is back as Seattle's starter this week, after missing two games due to quad and rib injuries.",
@@ -40,5 +34,5 @@
     "injuries"
   ],
   "hash": "bd18b9539518c5b5",
-  "queuedAt": "2026-11-28T07:46:49.996Z"
+  "queuedAt": "2026-11-28T20:32:17.607Z"
 }
