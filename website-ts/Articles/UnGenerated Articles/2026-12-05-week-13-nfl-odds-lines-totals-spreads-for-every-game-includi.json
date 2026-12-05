@@ -1,12 +1,12 @@
 {
-  "title": "Week 13 NFL odds, lines, totals, spreads for every game, including Bengals-Browns, Jaguars-Bears, 49ers-Giants",
+  "title": "Week 13 NFL odds, lines, totals, spreads for every game, including Browns-Bengals, Jaguars-Bears, 49ers-Giants",
   "category": "general",
   "sources": [
     {
       "name": "CBS Sports NFL",
-      "title": "Week 13 NFL odds, lines, totals, spreads for every game, including Bengals-Browns, Jaguars-Bears, 49ers-Giants",
+      "title": "Week 13 NFL odds, lines, totals, spreads for every game, including Browns-Bengals, Jaguars-Bears, 49ers-Giants",
       "description": "See the latest Week 13 NFL odds, spreads, moneylines and totals for every game, including Browns-Bengals, Steelers-Texans and Seahawks-Cowboys.",
-      "url": "https://www.cbssports.com/betting/news/week-13-nfl-betting-lines-odds-totals-spreads/"
+      "url": "https://www.cbssports.com/betting/news/week-13-nfl-betting-lines-odds-spreads-totals/"
     }
   ],
   "keywords": [
@@ -16,16 +16,15 @@
     "spreads",
     "every",
     "including",
-    "bengalsbrowns",
+    "brownsbengals",
     "jaguarsbears",
     "49ersgiants",
     "see",
     "latest",
     "moneylines",
-    "brownsbengals",
     "steelerstexans",
     "seahawkscowboys"
   ],
-  "hash": "d2eeaf7cd5504c62",
-  "queuedAt": "2026-12-05T08:42:59.262Z"
+  "hash": "fbb948ed14f8be22",
+  "queuedAt": "2026-12-05T21:35:49.998Z"
 }

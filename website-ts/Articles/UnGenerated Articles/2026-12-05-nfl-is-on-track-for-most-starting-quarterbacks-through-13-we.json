@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "NFL is on track for most starting quarterbacks through 13 weeks of a season",
-      "description": "The NFL has a quarterback issue in 2026.",
-      "url": "https://sports.yahoo.com/nfl/articles/nfl-track-most-starting-quarterbacks-035144296.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "NFL is on track for most starting quarterbacks through 13 weeks of a season",
       "description": "The NFL has a quarterback issue in 2026.",
@@ -25,5 +19,5 @@
     "2026"
   ],
   "hash": "1ee04d7a731da73c",
-  "queuedAt": "2026-12-05T08:42:53.543Z"
+  "queuedAt": "2026-12-05T21:35:53.495Z"
 }
