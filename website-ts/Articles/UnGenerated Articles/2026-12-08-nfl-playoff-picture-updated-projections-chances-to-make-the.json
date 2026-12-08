@@ -5,7 +5,7 @@
     {
       "name": "ESPN NFL",
       "title": "NFL playoff picture: Updated projections, chances to make the postseason",
-      "description": "With one game left in Week 13, we're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
+      "description": "With Week 14 on deck, we're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
       "url": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl"
     }
   ],
@@ -17,8 +17,7 @@
     "chances",
     "make",
     "postseason",
-    "one",
-    "left",
+    "deck",
     "looking",
     "14team",
     "line",
@@ -30,6 +29,6 @@
     "still",
     "field"
   ],
-  "hash": "fdf6260dc6764933",
-  "queuedAt": "2026-12-08T03:36:17.950Z"
+  "hash": "d1bd7eb464c81434",
+  "queuedAt": "2026-12-08T19:03:35.547Z"
 }
