@@ -3,12 +3,6 @@
   "category": "coaching",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Matthew Stafford says he had a \"dead-arm feel\" after hit in loss to Chiefs but fine now",
-      "description": "Matthew Stafford injured his right arm on a hard hit from George Karlaftis with 2:41 remaining in the first half of last Thursday night's loss to the Chiefs.",
-      "url": "https://sports.yahoo.com/nfl/articles/matthew-stafford-says-had-dead-221717834.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Matthew Stafford says he had a \"dead-arm feel\" after hit in loss to Chiefs but fine now",
       "description": "Matthew Stafford injured his right arm on a hard hit from George Karlaftis with 2:41 remaining in the first half of last Thursday night's loss to the Chiefs.",
@@ -42,5 +36,5 @@
     "nights"
   ],
   "hash": "f37588f391a2855d",
-  "queuedAt": "2026-12-09T04:22:28.891Z"
+  "queuedAt": "2026-12-09T21:28:52.806Z"
 }
