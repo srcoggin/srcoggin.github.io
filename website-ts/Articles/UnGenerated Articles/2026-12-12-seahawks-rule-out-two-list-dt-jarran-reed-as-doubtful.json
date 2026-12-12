@@ -3,12 +3,6 @@
   "category": "injuries",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Seahawks rule out two, list DT Jarran Reed as doubtful",
-      "description": "The Seahawks ruled out right tackle Abraham Lucas (ankle) and cornerback Nehemiah Pritchett (hamstring) for Sunday’s game against the Giants.",
-      "url": "https://sports.yahoo.com/nfl/articles/seahawks-rule-two-list-dt-225619585.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Seahawks rule out two, list DT Jarran Reed as doubtful",
       "description": "The Seahawks ruled out right tackle Abraham Lucas (ankle) and cornerback Nehemiah Pritchett (hamstring) for Sunday’s game against the Giants.",
@@ -39,5 +33,5 @@
     "giants"
   ],
   "hash": "1263d31009c59715",
-  "queuedAt": "2026-12-12T07:07:40.641Z"
+  "queuedAt": "2026-12-12T23:07:44.213Z"
 }
