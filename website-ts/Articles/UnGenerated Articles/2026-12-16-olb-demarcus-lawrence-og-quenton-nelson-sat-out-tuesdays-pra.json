@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "OLB DeMarcus Lawrence, OG Quenton Nelson sat out Tuesday's practice",
-      "description": "The Seahawks had a walkthrough Tuesday as they began preparations for Saturday's game against the Eagles.",
-      "url": "https://sports.yahoo.com/nfl/articles/olb-demarcus-lawrence-og-quenton-045246176.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "OLB DeMarcus Lawrence, OG Quenton Nelson sat out Tuesday's practice",
       "description": "The Seahawks had a walkthrough Tuesday as they began preparations for Saturday's game against the Eagles.",
@@ -36,5 +30,5 @@
     "eagles"
   ],
   "hash": "cff06aa91e826391",
-  "queuedAt": "2026-12-16T07:10:17.621Z"
+  "queuedAt": "2026-12-16T18:20:07.557Z"
 }

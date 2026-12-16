@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Mike Evans returns to a limited practice, giving him a chance to play Thursday",
-      "description": "49ers wide receiver Mike Evans returned to practice Tuesday as a limited participant.",
-      "url": "https://sports.yahoo.com/nfl/articles/mike-evans-returns-limited-practice-035552288.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Mike Evans returns to a limited practice, giving him a chance to play Thursday",
       "description": "49ers wide receiver Mike Evans returned to practice Tuesday as a limited participant.",
@@ -34,5 +28,5 @@
     "participant"
   ],
   "hash": "b1002e524dbd6291",
-  "queuedAt": "2026-12-16T07:10:17.892Z"
+  "queuedAt": "2026-12-16T18:20:06.939Z"
 }
