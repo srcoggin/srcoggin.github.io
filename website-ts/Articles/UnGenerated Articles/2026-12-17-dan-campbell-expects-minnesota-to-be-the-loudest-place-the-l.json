@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Dan Campbell expects Minnesota to be the loudest place the Lions have played",
-      "description": "The Lions are preparing for significant crowd noise when they play the Vikings on Sunday night.",
-      "url": "https://sports.yahoo.com/nfl/articles/dan-campbell-expects-minnesota-loudest-085013027.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Dan Campbell expects Minnesota to be the loudest place the Lions have played",
       "description": "The Lions are preparing for significant crowd noise when they play the Vikings on Sunday night.",
@@ -35,5 +29,5 @@
     "night"
   ],
   "hash": "607bf56d8c5ca0c2",
-  "queuedAt": "2026-12-17T13:44:47.164Z"
+  "queuedAt": "2026-12-17T22:53:54.853Z"
 }
