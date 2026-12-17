@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Bills-Packers averaged 23.9 million on Sunday night",
-      "description": "Sunday night's showdown between the Bills and the Packers produced a solid showing on Sunday Night Football.",
-      "url": "https://sports.yahoo.com/nfl/articles/bills-packers-averaged-23-9-214906256.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Bills-Packers averaged 23.9 million on Sunday night",
       "description": "Sunday night's showdown between the Bills and the Packers produced a solid showing on Sunday Night Football.",
@@ -31,5 +25,5 @@
     "showing"
   ],
   "hash": "c4517b9ba30c7052",
-  "queuedAt": "2026-12-17T00:54:01.390Z"
+  "queuedAt": "2026-12-17T06:16:37.627Z"
 }

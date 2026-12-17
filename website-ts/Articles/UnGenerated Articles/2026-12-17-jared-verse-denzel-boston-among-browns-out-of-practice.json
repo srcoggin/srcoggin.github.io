@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Jared Verse, Denzel Boston among Browns out of practice",
-      "description": "The Browns were missing players on both sides of the ball at Wednesday's practice.",
-      "url": "https://sports.yahoo.com/nfl/articles/jared-verse-denzel-boston-among-214148934.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Jared Verse, Denzel Boston among Browns out of practice",
       "description": "The Browns were missing players on both sides of the ball at Wednesday's practice.",
@@ -32,5 +26,5 @@
     "wednesdays"
   ],
   "hash": "677c38d3ea77ef7c",
-  "queuedAt": "2026-12-17T00:54:01.439Z"
+  "queuedAt": "2026-12-17T06:16:37.705Z"
 }
