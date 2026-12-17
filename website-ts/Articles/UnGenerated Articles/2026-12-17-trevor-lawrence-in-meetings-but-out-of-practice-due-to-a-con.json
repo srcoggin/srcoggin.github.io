@@ -3,12 +3,6 @@
   "category": "injuries",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Trevor Lawrence in meetings, but out of practice due to a concussion",
-      "description": "Jaguars quarterback Trevor Lawrence did not practice on Wednesday.",
-      "url": "https://sports.yahoo.com/nfl/articles/trevor-lawrence-meetings-practice-due-234733285.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Trevor Lawrence in meetings, but out of practice due to a concussion",
       "description": "Jaguars quarterback Trevor Lawrence did not practice on Wednesday.",
@@ -28,5 +22,5 @@
     "wednesday"
   ],
   "hash": "d37377e8b2d542ed",
-  "queuedAt": "2026-12-17T06:16:31.938Z"
+  "queuedAt": "2026-12-17T13:44:52.906Z"
 }

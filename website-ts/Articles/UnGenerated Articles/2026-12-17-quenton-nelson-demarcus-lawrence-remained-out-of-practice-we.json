@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Quenton Nelson, DeMarcus Lawrence remained out of practice Wednesday",
-      "description": "The Seahawks estimated that left guard Quenton Nelson and linebacker DeMarcus Lawrence would have missed practice on Tuesday and their status didn't change when the team got on the field on Wednesday.",
-      "url": "https://sports.yahoo.com/nfl/articles/quenton-nelson-demarcus-lawrence-remained-235657117.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Quenton Nelson, DeMarcus Lawrence remained out of practice Wednesday",
       "description": "The Seahawks estimated that left guard Quenton Nelson and linebacker DeMarcus Lawrence would have missed practice on Tuesday and their status didn't change when the team got on the field on Wednesday.",
@@ -40,5 +34,5 @@
     "field"
   ],
   "hash": "e2ae60c7421d409e",
-  "queuedAt": "2026-12-17T06:16:31.791Z"
+  "queuedAt": "2026-12-17T13:44:52.784Z"
 }

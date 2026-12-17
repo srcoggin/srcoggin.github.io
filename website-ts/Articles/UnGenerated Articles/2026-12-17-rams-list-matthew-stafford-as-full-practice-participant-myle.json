@@ -3,12 +3,6 @@
   "category": "coaching",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Rams list Matthew Stafford as full practice participant, Myles Garrett as out of practice",
-      "description": "Rams quarterback Matthew Stafford has declined to delve into the details of his right elbow injury, but he's been adamant that it won't keep him from playing and it didn't limit his practice work either.",
-      "url": "https://sports.yahoo.com/nfl/articles/rams-list-matthew-stafford-full-224042326.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Rams list Matthew Stafford as full practice participant, Myles Garrett as out of practice",
       "description": "Rams quarterback Matthew Stafford has declined to delve into the details of his right elbow injury, but he's been adamant that it won't keep him from playing and it didn't limit his practice work either.",
@@ -47,5 +41,5 @@
     "either"
   ],
   "hash": "a9b1dbf21c3b9fd3",
-  "queuedAt": "2026-12-17T06:16:32.008Z"
+  "queuedAt": "2026-12-17T13:44:52.962Z"
 }

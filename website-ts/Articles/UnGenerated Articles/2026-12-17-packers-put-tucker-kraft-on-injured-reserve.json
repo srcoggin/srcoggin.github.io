@@ -3,12 +3,6 @@
   "category": "injuries",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Packers put Tucker Kraft on injured reserve",
-      "description": "Packers tight end Tucker Kraft tore his MCL last Sunday and he was officially ruled out for the rest of the regular season on Wednesday.",
-      "url": "https://sports.yahoo.com/nfl/articles/packers-put-tucker-kraft-injured-233021886.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Packers put Tucker Kraft on injured reserve",
       "description": "Packers tight end Tucker Kraft tore his MCL last Sunday and he was officially ruled out for the rest of the regular season on Wednesday.",
@@ -37,5 +31,5 @@
     "wednesday"
   ],
   "hash": "82532f6b7c45891e",
-  "queuedAt": "2026-12-17T06:16:30.389Z"
+  "queuedAt": "2026-12-17T13:44:46.901Z"
 }
