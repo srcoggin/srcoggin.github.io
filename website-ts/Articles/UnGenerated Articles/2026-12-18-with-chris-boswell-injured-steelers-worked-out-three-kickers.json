@@ -3,12 +3,6 @@
   "category": "injuries",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "With Chris Boswell injured, Steelers worked out three kickers",
-      "description": "As the Steelers prepare to host the Ravens in what could be a low-scoring game, every point will matter.",
-      "url": "https://sports.yahoo.com/nfl/articles/chris-boswell-injured-steelers-worked-014647784.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "With Chris Boswell injured, Steelers worked out three kickers",
       "description": "As the Steelers prepare to host the Ravens in what could be a low-scoring game, every point will matter.",
@@ -34,5 +28,5 @@
     "matter"
   ],
   "hash": "549208306b1acc7a",
-  "queuedAt": "2026-12-18T05:57:08.553Z"
+  "queuedAt": "2026-12-18T13:53:07.085Z"
 }

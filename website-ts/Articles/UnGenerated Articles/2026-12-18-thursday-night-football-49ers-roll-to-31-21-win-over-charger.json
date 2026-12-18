@@ -3,12 +3,6 @@
   "category": "superbowl",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Thursday Night Football: 49ers roll to 31-21 win over Chargers",
-      "description": "San Francisco is now 13-1 with the inside track to the NFC's No. 1 seed for the 2026 postseason.",
-      "url": "https://sports.yahoo.com/nfl/articles/thursday-night-football-49ers-roll-043157566.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Thursday Night Football: 49ers roll to 31-21 win over Chargers",
       "description": "San Francisco is now 13-1 with the inside track to the NFC's No. 1 seed for the 2026 postseason.",
@@ -36,5 +30,5 @@
     "postseason"
   ],
   "hash": "268c7495a9ad9e48",
-  "queuedAt": "2026-12-18T05:57:08.312Z"
+  "queuedAt": "2026-12-18T13:53:06.061Z"
 }
