@@ -4,6 +4,12 @@
   "sources": [
     {
       "name": "Yahoo Sports NFL",
+      "title": "Fantasy Football Rankings: Hayden Winks' RB Blueprint for Week 15",
+      "description": "Fantasy football analyst Hayden Winks lays out the blueprint for the RB position in Week 15.",
+      "url": "https://sports.yahoo.com/fantasy/article/fantasy-football-rankings-hayden-winks-rb-blueprint-for-week-15-205309914.html"
+    },
+    {
+      "name": "Yahoo Sports NFL",
       "title": "Fantasy Football Rankings: Hayden Winks' QB/TE/DEF/K Blueprint for Week 15",
       "description": "Fantasy football analyst Hayden Winks lays out the blueprint for the onesie positions in Week 15.",
       "url": "https://sports.yahoo.com/fantasy/article/fantasy-football-rankings-hayden-winks-qbtedefk-blueprint-for-week-15-162157493.html"
@@ -20,15 +26,15 @@
     "rankings",
     "hayden",
     "winks",
-    "qbtedefk",
     "blueprint",
     "analyst",
     "lays",
     "out",
+    "position",
+    "qbtedefk",
     "onesie",
-    "positions",
-    "position"
+    "positions"
   ],
-  "hash": "9de14c58eb043cea",
-  "queuedAt": "2026-12-19T05:18:13.255Z"
+  "hash": "f61d0062bf3e5ac2",
+  "queuedAt": "2026-12-19T12:32:35.118Z"
 }
