@@ -3,12 +3,6 @@
   "category": "team-news",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Bears-Bills is only fourth game since 2000 with both teams nine games over .500",
-      "description": "When Bills quarterback Josh Allen runs out of the tunnel tonight at the team's new stadium (fortunately not in the hideous Nickel City Batman uniforms), he'll be preparing to lead his team to victory under rare circumstances.",
-      "url": "https://sports.yahoo.com/nfl/articles/bears-bills-only-fourth-game-152340754.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Bears-Bills is only fourth game since 2000 with both teams nine games over .500",
       "description": "When Bills quarterback Josh Allen runs out of the tunnel tonight at the team's new stadium (fortunately not in the hideous Nickel City Batman uniforms), he'll be preparing to lead his team to victory under rare circumstances.",
@@ -51,5 +45,5 @@
     "circumstances"
   ],
   "hash": "14ecf76b6c856fe4",
-  "queuedAt": "2026-12-19T18:01:07.951Z"
+  "queuedAt": "2026-12-19T22:01:34.133Z"
 }
