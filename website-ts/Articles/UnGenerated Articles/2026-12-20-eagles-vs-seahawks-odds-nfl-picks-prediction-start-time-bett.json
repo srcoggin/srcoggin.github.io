@@ -4,20 +4,14 @@
   "sources": [
     {
       "name": "CBS Sports NFL",
-      "title": "Bears vs. Bills odds, picks, prediction, start time: NFL Week 15 betting preview, best bets for Saturday",
-      "description": "Best bets and betting preview for Buffalo Bills vs. Chicago Bears on Saturday",
-      "url": "https://www.cbssports.com/betting/news/bears-vs-bills-odds-picks-prediction-start-time-nfl-week-15-betting-preview-best-bets-for-saturday/"
-    },
-    {
-      "name": "CBS Sports NFL",
       "title": "Eagles vs. Seahawks odds, NFL picks, prediction, start time: Betting preview, best bets for Saturday, Dec. 19",
       "description": "Best bets and betting preview for Philadelphia Eagles vs. Seattle Seahawks on Saturday",
       "url": "https://www.cbssports.com/betting/news/eagles-vs-seahawks-odds-nfl-picks-prediction-start-time-betting-preview-best-bets-for-saturday-dec-19/"
     }
   ],
   "keywords": [
-    "bears",
-    "bills",
+    "eagles",
+    "seahawks",
     "odds",
     "picks",
     "prediction",
@@ -28,14 +22,10 @@
     "best",
     "bets",
     "saturday",
-    "buffalo",
-    "chicago",
-    "eagles",
-    "seahawks",
     "dec",
     "philadelphia",
     "seattle"
   ],
-  "hash": "8da868fa605e6c11",
-  "queuedAt": "2026-12-20T13:01:27.014Z"
+  "hash": "f415a7ed216c90e3",
+  "queuedAt": "2026-12-20T18:45:30.298Z"
 }

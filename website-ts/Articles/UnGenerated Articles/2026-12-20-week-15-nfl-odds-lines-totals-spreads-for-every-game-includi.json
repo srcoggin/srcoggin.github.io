@@ -1,12 +1,12 @@
 {
-  "title": "Week 15 NFL odds, lines, totals, spreads for every game, including Bears-Bills, Seahawks-Eagles, more",
+  "title": "Week 15 NFL odds, lines, totals, spreads for every game, including Browns-Giants, Cowboys-Rams, and more",
   "category": "general",
   "sources": [
     {
       "name": "CBS Sports NFL",
-      "title": "Week 15 NFL odds, lines, totals, spreads for every game, including Bears-Bills, Seahawks-Eagles, more",
-      "description": "Check out the latest Week 15 NFL odds, lines, and spreads for every matchup, including Eagles-Seahawks and Bills-Bears.",
-      "url": "https://www.cbssports.com/betting/news/week-15-nfl-betting-lines-odds-spreads-totals/"
+      "title": "Week 15 NFL odds, lines, totals, spreads for every game, including Browns-Giants, Cowboys-Rams, and more",
+      "description": "Check out the latest Week 15 NFL odds, lines, and spreads for every matchup, including Browns-Giants, Cowboys-Rams and Lions-Vikings.",
+      "url": "https://www.cbssports.com/betting/news/week-15-nfl-betting-odds-totals-lines-spreads/"
     }
   ],
   "keywords": [
@@ -16,15 +16,14 @@
     "spreads",
     "every",
     "including",
-    "bearsbills",
-    "seahawkseagles",
+    "brownsgiants",
+    "cowboysrams",
     "check",
     "out",
     "latest",
     "matchup",
-    "eaglesseahawks",
-    "billsbears"
+    "lionsvikings"
   ],
-  "hash": "9128d480b1df68a4",
-  "queuedAt": "2026-12-20T13:01:31.359Z"
+  "hash": "c71b335142c9fc36",
+  "queuedAt": "2026-12-20T18:45:29.084Z"
 }
