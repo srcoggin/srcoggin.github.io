@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Josh Allen's fourth TD throw has Bills back up by 10",
-      "description": "Josh Allen threw his fourth touchdown pass, and Keon Coleman's 10-yard score with 4:48 remaining might be the death kneel for the Bears.",
-      "url": "https://sports.yahoo.com/nfl/articles/josh-allens-fourth-td-throw-041516729.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Josh Allen's fourth TD throw has Bills back up by 10",
       "description": "Josh Allen threw his fourth touchdown pass, and Keon Coleman's 10-yard score with 4:48 remaining might be the death kneel for the Bears.",
@@ -38,5 +32,5 @@
     "bears"
   ],
   "hash": "e89df77c79335fdc",
-  "queuedAt": "2026-12-20T05:42:54.283Z"
+  "queuedAt": "2026-12-20T13:01:32.518Z"
 }

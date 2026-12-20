@@ -3,12 +3,6 @@
   "category": "injuries",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Patrick Mahomes has no injury designation for Monday night",
-      "description": "Late in Kansas City's Week 14 loss to the Bengals, Chiefs quarterback Patrick Mahomes grabbed at his hamstring.",
-      "url": "https://sports.yahoo.com/nfl/articles/patrick-mahomes-no-injury-designation-013952939.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Patrick Mahomes has no injury designation for Monday night",
       "description": "Late in Kansas City's Week 14 loss to the Bengals, Chiefs quarterback Patrick Mahomes grabbed at his hamstring.",
@@ -34,5 +28,5 @@
     "hamstring"
   ],
   "hash": "fa0ab56f8fa605fb",
-  "queuedAt": "2026-12-20T05:42:54.892Z"
+  "queuedAt": "2026-12-20T13:01:33.461Z"
 }

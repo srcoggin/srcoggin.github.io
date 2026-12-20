@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "D'Andre Swift's TD run has Bears back to within 24-21",
-      "description": "The Bears scored on their first two drives before going six drives without any points.",
-      "url": "https://sports.yahoo.com/nfl/articles/dandre-swifts-td-run-bears-040703810.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "D'Andre Swift's TD run has Bears back to within 24-21",
       "description": "The Bears scored on their first two drives before going six drives without any points.",
@@ -35,5 +29,5 @@
     "points"
   ],
   "hash": "d2a0fb228d880fa2",
-  "queuedAt": "2026-12-20T05:42:54.375Z"
+  "queuedAt": "2026-12-20T13:01:32.587Z"
 }

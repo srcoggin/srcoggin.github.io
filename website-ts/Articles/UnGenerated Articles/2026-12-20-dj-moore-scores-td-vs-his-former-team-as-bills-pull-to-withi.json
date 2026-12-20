@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "DJ Moore scores TD vs. his former team as Bills pull to within 14-6 of Bears",
-      "description": "DJ Moore spent three seasons in Chicago and caught 244 passes for 3,012 yards and 20 touchdowns.",
-      "url": "https://sports.yahoo.com/nfl/articles/dj-moore-scores-td-vs-020446506.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "DJ Moore scores TD vs. his former team as Bills pull to within 14-6 of Bears",
       "description": "DJ Moore spent three seasons in Chicago and caught 244 passes for 3,012 yards and 20 touchdowns.",
@@ -37,5 +31,5 @@
     "touchdowns"
   ],
   "hash": "488a61e3651d0cb3",
-  "queuedAt": "2026-12-20T05:42:54.640Z"
+  "queuedAt": "2026-12-20T13:01:33.125Z"
 }

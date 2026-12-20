@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Bills clinch AFC East with 34-28 win over Bears",
-      "description": "Bills wide receiver DJ Moore caught six passes for 113 yards and two touchdowns against his former team.",
-      "url": "https://sports.yahoo.com/nfl/articles/bills-clinch-afc-east-34-044451893.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Bills clinch AFC East with 34-28 win over Bears",
       "description": "Bills wide receiver DJ Moore caught six passes for 113 yards and two touchdowns against his former team.",
@@ -39,5 +33,5 @@
     "former"
   ],
   "hash": "9220e1a1a8391256",
-  "queuedAt": "2026-12-20T05:42:54.189Z"
+  "queuedAt": "2026-12-20T13:01:32.433Z"
 }

@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 15",
-      "description": "The Bills, Jaguars, Broncos, Panthers, Bears, Lions and Vikings can all clinch playoff berths this week.",
-      "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-2026-updated-090035563.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 15",
       "description": "The Bills, Jaguars, Broncos, Panthers, Bears, Lions and Vikings can all clinch playoff berths this week.",
@@ -37,5 +31,5 @@
     "this"
   ],
   "hash": "70b00ba996dc3640",
-  "queuedAt": "2026-12-20T05:42:53.348Z"
+  "queuedAt": "2026-12-20T13:01:26.731Z"
 }

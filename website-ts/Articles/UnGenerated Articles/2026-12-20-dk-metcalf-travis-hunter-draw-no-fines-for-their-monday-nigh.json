@@ -3,12 +3,6 @@
   "category": "player-news",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "DK Metcalf, Travis Hunter draw no fines for their Monday night altercation",
-      "description": "On Monday night, Steelers receiver DK Metcalf and Jaguars cornerback Travis Hunter had an on-field scuffle.",
-      "url": "https://sports.yahoo.com/nfl/articles/dk-metcalf-travis-hunter-draw-015442153.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "DK Metcalf, Travis Hunter draw no fines for their Monday night altercation",
       "description": "On Monday night, Steelers receiver DK Metcalf and Jaguars cornerback Travis Hunter had an on-field scuffle.",
@@ -33,5 +27,5 @@
     "scuffle"
   ],
   "hash": "23bcbca37698c690",
-  "queuedAt": "2026-12-20T05:42:54.719Z"
+  "queuedAt": "2026-12-20T13:01:33.186Z"
 }
