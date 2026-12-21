@@ -3,12 +3,6 @@
   "category": "team-news",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "With Cowboys eliminated, Brian Schottenheimer's future becomes the focal point",
-      "description": "After the Cowboys lost to the Seahawks to cap Week 13, owner and G.M.",
-      "url": "https://sports.yahoo.com/nfl/articles/cowboys-eliminated-brian-schottenheimers-future-045635037.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "With Cowboys eliminated, Brian Schottenheimer's future becomes the focal point",
       "description": "After the Cowboys lost to the Seahawks to cap Week 13, owner and G.M.",
@@ -30,5 +24,5 @@
     "owner"
   ],
   "hash": "2be3344dcef9e7dd",
-  "queuedAt": "2026-12-21T05:53:24.335Z"
+  "queuedAt": "2026-12-21T16:28:24.833Z"
 }

@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "As Buccaneers focus on supporting Bucky Irving, he had no locker at Sunday's game",
-      "description": "As Buccaneers running back Bucky Irving's playing career remains fluid at best, the team has one concern only — supporting Bucky Irving as a human being.",
-      "url": "https://sports.yahoo.com/nfl/articles/buccaneers-focus-supporting-bucky-irving-044036301.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "As Buccaneers focus on supporting Bucky Irving, he had no locker at Sunday's game",
       "description": "As Buccaneers running back Bucky Irving's playing career remains fluid at best, the team has one concern only — supporting Bucky Irving as a human being.",
@@ -36,5 +30,5 @@
     "human"
   ],
   "hash": "c5772cc2482ad8be",
-  "queuedAt": "2026-12-21T05:53:24.410Z"
+  "queuedAt": "2026-12-21T16:28:24.928Z"
 }
