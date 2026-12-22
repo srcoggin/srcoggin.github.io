@@ -3,12 +3,6 @@
   "category": "injuries",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Monday Night Football: Patriots QB Tommy DeVito, WR DeMario Douglas officially active vs. Chiefs",
-      "description": "Tommy DeVito's chest injury had him questionable for Monday Night Football against the Chiefs.",
-      "url": "https://sports.yahoo.com/nfl/articles/monday-night-football-patriots-qb-235857971.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Monday Night Football: Patriots QB Tommy DeVito, WR DeMario Douglas officially active vs. Chiefs",
       "description": "Tommy DeVito's chest injury had him questionable for Monday Night Football against the Chiefs.",
@@ -34,5 +28,5 @@
     "against"
   ],
   "hash": "d37c41601e6931ca",
-  "queuedAt": "2026-12-22T02:08:42.158Z"
+  "queuedAt": "2026-12-22T14:43:26.955Z"
 }

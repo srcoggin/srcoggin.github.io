@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Texans estimate CB Derek Stingley, DE Will Anderson Jr. as limited practice participants",
-      "description": "The Texans lost several players during Sunday's loss to the Jaguars, including linebacker Henry To'oTo'o and cornerback Derek Stingley Jr.",
-      "url": "https://sports.yahoo.com/nfl/articles/texans-estimate-cb-derek-stingley-011752421.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Texans estimate CB Derek Stingley, DE Will Anderson Jr. as limited practice participants",
       "description": "The Texans lost several players during Sunday's loss to the Jaguars, including linebacker Henry To'oTo'o and cornerback Derek Stingley Jr.",
@@ -37,5 +31,5 @@
     "cornerback"
   ],
   "hash": "f16766d9821083e8",
-  "queuedAt": "2026-12-22T02:08:44.507Z"
+  "queuedAt": "2026-12-22T14:43:31.652Z"
 }

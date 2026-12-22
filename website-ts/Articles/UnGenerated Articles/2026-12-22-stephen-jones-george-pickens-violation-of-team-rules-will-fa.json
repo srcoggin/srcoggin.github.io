@@ -3,12 +3,6 @@
   "category": "draft",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Stephen Jones: George Pickens' violation of team rules will factor into offseason decision",
-      "description": "Cowboys wide receiver George Pickens didn't play the first series Sunday as punishment for not meeting team requirements last week.",
-      "url": "https://sports.yahoo.com/nfl/articles/stephen-jones-george-pickens-violation-222738155.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Stephen Jones: George Pickens' violation of team rules will factor into offseason decision",
       "description": "Cowboys wide receiver George Pickens didn't play the first series Sunday as punishment for not meeting team requirements last week.",
@@ -39,5 +33,5 @@
     "last"
   ],
   "hash": "ca8b44c54e9517a4",
-  "queuedAt": "2026-12-22T02:08:44.719Z"
+  "queuedAt": "2026-12-22T14:43:31.955Z"
 }
