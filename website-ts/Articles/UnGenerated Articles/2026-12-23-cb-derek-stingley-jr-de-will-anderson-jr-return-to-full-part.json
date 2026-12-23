@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "CB Derek Stingley Jr., DE Will Anderson Jr. return to full participation in Tuesday's practice",
-      "description": "The Texans had five players return to full participation in Tuesday's practice.",
-      "url": "https://sports.yahoo.com/nfl/articles/cb-derek-stingley-jr-anderson-002706444.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "CB Derek Stingley Jr., DE Will Anderson Jr. return to full participation in Tuesday's practice",
       "description": "The Texans had five players return to full participation in Tuesday's practice.",
@@ -29,5 +23,5 @@
     "players"
   ],
   "hash": "fd4cc1b472c52351",
-  "queuedAt": "2026-12-23T06:20:33.925Z"
+  "queuedAt": "2026-12-23T14:46:59.322Z"
 }

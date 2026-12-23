@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Bills list Greg Rousseau as limited in practice",
-      "description": "The Bills have played their last two games without linebacker Greg Rousseau and they said he would have remained a limited practice participant on Tuesday.",
-      "url": "https://sports.yahoo.com/nfl/articles/bills-list-greg-rousseau-limited-230947969.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Bills list Greg Rousseau as limited in practice",
       "description": "The Bills have played their last two games without linebacker Greg Rousseau and they said he would have remained a limited practice participant on Tuesday.",
@@ -36,5 +30,5 @@
     "tuesday"
   ],
   "hash": "4032dd4df2efd337",
-  "queuedAt": "2026-12-23T06:20:33.977Z"
+  "queuedAt": "2026-12-23T14:46:58.145Z"
 }

@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Davante Adams listed as limited participant in his return",
-      "description": "Rams wide receiver Davante Adams returned to practice as a limited participant on Tuesday.",
-      "url": "https://sports.yahoo.com/nfl/articles/davante-adams-listed-limited-participant-022559161.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Davante Adams listed as limited participant in his return",
       "description": "Rams wide receiver Davante Adams returned to practice as a limited participant on Tuesday.",
@@ -31,5 +25,5 @@
     "tuesday"
   ],
   "hash": "e33c974826d9bcaa",
-  "queuedAt": "2026-12-23T06:20:33.828Z"
+  "queuedAt": "2026-12-23T14:46:59.168Z"
 }

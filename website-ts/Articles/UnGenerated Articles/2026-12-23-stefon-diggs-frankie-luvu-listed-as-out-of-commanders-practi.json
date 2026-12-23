@@ -3,12 +3,6 @@
   "category": "injuries",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Stefon Diggs, Frankie Luvu listed as out of Commanders practice Tuesday",
-      "description": "The Commanders listed a number of players as out of practice on Tuesday's injury report, including wide receiver Stefon Diggs.",
-      "url": "https://sports.yahoo.com/nfl/articles/stefon-diggs-frankie-luvu-listed-225414389.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Stefon Diggs, Frankie Luvu listed as out of Commanders practice Tuesday",
       "description": "The Commanders listed a number of players as out of practice on Tuesday's injury report, including wide receiver Stefon Diggs.",
@@ -35,5 +29,5 @@
     "receiver"
   ],
   "hash": "de8092a560b49f05",
-  "queuedAt": "2026-12-23T06:20:32.324Z"
+  "queuedAt": "2026-12-23T14:46:50.776Z"
 }

@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Broncos list OT Mike McGlinchey as limited participant Tuesday",
-      "description": "Broncos offensive tackle Mike McGlinchey reportedly has a high-ankle sprain, but that might not keep him from playing.",
-      "url": "https://sports.yahoo.com/nfl/articles/broncos-list-ot-mike-mcglinchey-004623545.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Broncos list OT Mike McGlinchey as limited participant Tuesday",
       "description": "Broncos offensive tackle Mike McGlinchey reportedly has a high-ankle sprain, but that might not keep him from playing.",
@@ -34,5 +28,5 @@
     "playing"
   ],
   "hash": "006a5d74a3df3809",
-  "queuedAt": "2026-12-23T06:20:32.234Z"
+  "queuedAt": "2026-12-23T14:46:50.512Z"
 }

@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Steelers worked out QBs Mark Gronowski, Seth Henigan",
-      "description": "The Steelers had four quarterbacks on the active roster for much of the season.",
-      "url": "https://sports.yahoo.com/nfl/articles/steelers-worked-qbs-mark-gronowski-044034742.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Steelers worked out QBs Mark Gronowski, Seth Henigan",
       "description": "The Steelers had four quarterbacks on the active roster for much of the season.",
@@ -31,5 +25,5 @@
     "much"
   ],
   "hash": "83128fb2480433d2",
-  "queuedAt": "2026-12-23T06:20:33.737Z"
+  "queuedAt": "2026-12-23T14:46:58.924Z"
 }
