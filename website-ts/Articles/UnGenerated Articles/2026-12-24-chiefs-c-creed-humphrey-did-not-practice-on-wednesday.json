@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Chiefs C Creed Humphrey did not practice on Wednesday",
-      "description": "Chiefs center Creed Humphrey did not practice on Wednesday, but the team is hopeful that he'll be ready to go for Sunday's game against the 49ers.",
-      "url": "https://sports.yahoo.com/nfl/articles/chiefs-c-creed-humphrey-did-220955250.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Chiefs C Creed Humphrey did not practice on Wednesday",
       "description": "Chiefs center Creed Humphrey did not practice on Wednesday, but the team is hopeful that he'll be ready to go for Sunday's game against the 49ers.",
@@ -31,5 +25,5 @@
     "49ers"
   ],
   "hash": "f495385bdfa4f991",
-  "queuedAt": "2026-12-24T00:45:39.399Z"
+  "queuedAt": "2026-12-24T06:42:16.449Z"
 }

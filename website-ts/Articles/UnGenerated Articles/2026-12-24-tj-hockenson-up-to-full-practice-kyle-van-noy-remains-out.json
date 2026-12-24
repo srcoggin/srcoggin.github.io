@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "T.J. Hockenson up to full practice, Kyle Van Noy remains out",
-      "description": "Vikings tight end T.J.",
-      "url": "https://sports.yahoo.com/nfl/articles/t-j-hockenson-full-practice-223053407.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "T.J. Hockenson up to full practice, Kyle Van Noy remains out",
       "description": "Vikings tight end T.J.",
@@ -29,5 +23,5 @@
     "end"
   ],
   "hash": "3576bac9967f92b9",
-  "queuedAt": "2026-12-24T00:45:39.177Z"
+  "queuedAt": "2026-12-24T06:42:16.234Z"
 }

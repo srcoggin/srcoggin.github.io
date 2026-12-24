@@ -3,12 +3,6 @@
   "category": "coaching",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Report: Bill Belichick would \"consider\" Cowboys job, \"if Dallas reached out\"",
-      "description": "The recent chatter linking North Carolina coach Bill Belichick to potential NFL vacancies that have yet to emerge seems to be a media creation, possibly stoked by Belichick himself.",
-      "url": "https://sports.yahoo.com/nfl/articles/report-bill-belichick-consider-cowboys-214914027.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Report: Bill Belichick would \"consider\" Cowboys job, \"if Dallas reached out\"",
       "description": "The recent chatter linking North Carolina coach Bill Belichick to potential NFL vacancies that have yet to emerge seems to be a media creation, possibly stoked by Belichick himself.",
@@ -44,5 +38,5 @@
     "himself"
   ],
   "hash": "3343ab60a261bfbb",
-  "queuedAt": "2026-12-24T00:45:36.143Z"
+  "queuedAt": "2026-12-24T06:42:10.215Z"
 }
