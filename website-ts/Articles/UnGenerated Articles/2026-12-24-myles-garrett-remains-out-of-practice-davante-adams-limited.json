@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Myles Garrett remains out of practice; Davante Adams limited but won't play Friday",
-      "description": "Rams wide receiver Davante Adams remained limited in Wednesday's practice.",
-      "url": "https://sports.yahoo.com/nfl/articles/myles-garrett-remains-practice-davante-231622387.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Myles Garrett remains out of practice; Davante Adams limited but won't play Friday",
       "description": "Rams wide receiver Davante Adams remained limited in Wednesday's practice.",
@@ -34,5 +28,5 @@
     "wednesdays"
   ],
   "hash": "fc472e747a3a1faf",
-  "queuedAt": "2026-12-24T06:42:10.775Z"
+  "queuedAt": "2026-12-24T14:56:28.205Z"
 }

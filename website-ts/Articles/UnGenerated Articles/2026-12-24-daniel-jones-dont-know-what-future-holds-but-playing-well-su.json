@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Daniel Jones: Don't know what future holds, but playing well Sunday helps everybody",
-      "description": "Jones will make his first start for the Falcons this week.",
-      "url": "https://sports.yahoo.com/nfl/articles/daniel-jones-dont-know-future-233141643.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Daniel Jones: Don't know what future holds, but playing well Sunday helps everybody",
       "description": "Jones will make his first start for the Falcons this week.",
@@ -36,5 +30,5 @@
     "this"
   ],
   "hash": "d6c8d7846e4e6f19",
-  "queuedAt": "2026-12-24T06:42:10.707Z"
+  "queuedAt": "2026-12-24T14:56:28.355Z"
 }

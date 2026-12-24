@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Alex Singleton, Jonathon Cooper remain out of Broncos practice",
-      "description": "The Broncos were missing a number of defensive players at Wednesday's practice.",
-      "url": "https://sports.yahoo.com/nfl/articles/alex-singleton-jonathon-cooper-remain-224523083.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Alex Singleton, Jonathon Cooper remain out of Broncos practice",
       "description": "The Broncos were missing a number of defensive players at Wednesday's practice.",
@@ -31,5 +25,5 @@
     "wednesdays"
   ],
   "hash": "c990461321ee5cd1",
-  "queuedAt": "2026-12-24T06:42:10.919Z"
+  "queuedAt": "2026-12-24T14:56:28.514Z"
 }

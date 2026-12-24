@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Patriots-Chiefs delivers a season-high 23.4 million viewers for Monday Night Football",
-      "description": "Monday night's upset of the Chiefs by the Patriots delivered for the umpteen Disney networks that televised the game.",
-      "url": "https://sports.yahoo.com/nfl/articles/patriots-chiefs-delivers-season-high-015735912.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Patriots-Chiefs delivers a season-high 23.4 million viewers for Monday Night Football",
       "description": "Monday night's upset of the Chiefs by the Patriots delivered for the umpteen Disney networks that televised the game.",
@@ -36,5 +30,5 @@
     "televised"
   ],
   "hash": "416443be891c8cf6",
-  "queuedAt": "2026-12-24T06:42:10.565Z"
+  "queuedAt": "2026-12-24T14:56:27.958Z"
 }

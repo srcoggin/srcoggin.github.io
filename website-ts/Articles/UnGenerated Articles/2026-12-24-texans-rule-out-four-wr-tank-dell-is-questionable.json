@@ -3,12 +3,6 @@
   "category": "injuries",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Texans rule out four; WR Tank Dell is questionable",
-      "description": "The Texans ruled out four players for Thursday's game against the Eagles.",
-      "url": "https://sports.yahoo.com/nfl/articles/texans-rule-four-wr-tank-000411967.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Texans rule out four; WR Tank Dell is questionable",
       "description": "The Texans ruled out four players for Thursday's game against the Eagles.",
@@ -30,5 +24,5 @@
     "eagles"
   ],
   "hash": "c469c1be90616aa5",
-  "queuedAt": "2026-12-24T06:42:10.637Z"
+  "queuedAt": "2026-12-24T14:56:28.284Z"
 }
