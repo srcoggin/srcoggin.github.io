@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Joe Mixon is on track to play for first time since January 2025",
-      "description": "Running back Joe Mixon last played in an NFL game nearly two years ago.",
-      "url": "https://sports.yahoo.com/nfl/articles/joe-mixon-track-play-first-124813364.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Joe Mixon is on track to play for first time since January 2025",
       "description": "Running back Joe Mixon last played in an NFL game nearly two years ago.",
@@ -35,5 +29,5 @@
     "ago"
   ],
   "hash": "d074946d0fc82de4",
-  "queuedAt": "2026-12-25T15:11:49.585Z"
+  "queuedAt": "2026-12-25T23:51:37.338Z"
 }

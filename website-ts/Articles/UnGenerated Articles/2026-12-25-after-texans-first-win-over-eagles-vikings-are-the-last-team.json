@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "After Texans' first win over Eagles, Vikings are the last team Houston hasn't beaten",
-      "description": "On Thursday night, the Texans beat the Eagles for the first time ever, ending an 0-6 streak since entering the NFL in 2002.",
-      "url": "https://sports.yahoo.com/nfl/articles/texans-first-win-over-eagles-130641462.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "After Texans' first win over Eagles, Vikings are the last team Houston hasn't beaten",
       "description": "On Thursday night, the Texans beat the Eagles for the first time ever, ending an 0-6 streak since entering the NFL in 2002.",
@@ -38,5 +32,5 @@
     "2002"
   ],
   "hash": "3291cef28df8d1d4",
-  "queuedAt": "2026-12-25T15:11:49.488Z"
+  "queuedAt": "2026-12-25T23:51:37.185Z"
 }

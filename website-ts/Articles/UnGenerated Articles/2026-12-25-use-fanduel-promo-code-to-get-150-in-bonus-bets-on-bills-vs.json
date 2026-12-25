@@ -1,7 +1,13 @@
 {
   "title": "Use FanDuel promo code to get $150 in bonus bets on Bills vs. Broncos, Rams vs. Seahawks, NFL Christmas Day",
-  "category": "general",
+  "category": "draft",
   "sources": [
+    {
+      "name": "CBS Sports NFL",
+      "title": "Use DraftKings promo code to get $150 bonus bets for Rams vs. Seahawks, NFL Christmas Day",
+      "description": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for NFL betting on Christmas Day",
+      "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-for-rams-seahawks-nfl-christmas-day/"
+    },
     {
       "name": "CBS Sports NFL",
       "title": "Use FanDuel promo code to get $150 in bonus bets on Bills vs. Broncos, Rams vs. Seahawks, NFL Christmas Day",
@@ -11,24 +17,31 @@
   ],
   "keywords": [
     "use",
-    "fanduel",
+    "draftkings",
     "promo",
     "code",
     "get",
     "150",
     "bonus",
     "bets",
-    "bills",
-    "broncos",
     "rams",
     "seahawks",
     "christmas",
     "day",
-    "sign",
-    "latest",
+    "offers",
+    "paid",
+    "within",
+    "days",
+    "your",
+    "first",
     "wager",
-    "your"
+    "betting",
+    "fanduel",
+    "bills",
+    "broncos",
+    "sign",
+    "latest"
   ],
-  "hash": "79730f2ccd731420",
-  "queuedAt": "2026-12-25T15:11:54.508Z"
+  "hash": "262cd9899f4859e9",
+  "queuedAt": "2026-12-25T23:51:31.840Z"
 }
