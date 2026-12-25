@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Tank Dell is inactive on Thursday night",
-      "description": "The Texans will be missing wide receiver Tank Dell on Thursday night.",
-      "url": "https://sports.yahoo.com/nfl/articles/tank-dell-inactive-thursday-night-235525850.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Tank Dell is inactive on Thursday night",
       "description": "The Texans will be missing wide receiver Tank Dell on Thursday night.",
@@ -27,5 +21,5 @@
     "receiver"
   ],
   "hash": "f79790c4057234de",
-  "queuedAt": "2026-12-25T06:00:07.099Z"
+  "queuedAt": "2026-12-25T15:11:57.330Z"
 }

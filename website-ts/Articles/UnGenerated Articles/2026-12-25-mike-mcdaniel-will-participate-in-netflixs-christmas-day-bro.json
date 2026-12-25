@@ -3,12 +3,6 @@
   "category": "coaching",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Mike McDaniel will participate in Netflix's Christmas Day broadcast",
-      "description": "Former Dolphins head coach and Chargers offensive coordinator Mike McDaniel doesn't currently have a job with an NFL team.",
-      "url": "https://sports.yahoo.com/nfl/articles/mike-mcdaniel-participate-netflixs-christmas-033207119.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Mike McDaniel will participate in Netflix's Christmas Day broadcast",
       "description": "Former Dolphins head coach and Chargers offensive coordinator Mike McDaniel doesn't currently have a job with an NFL team.",
@@ -35,5 +29,5 @@
     "job"
   ],
   "hash": "0777bfe562f5a2ba",
-  "queuedAt": "2026-12-25T06:00:06.898Z"
+  "queuedAt": "2026-12-25T15:11:56.903Z"
 }

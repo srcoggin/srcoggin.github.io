@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Thursday Night Football: Texans score late to beat Eagles 17-13",
-      "description": "C.J. Stroud threw a 29-yard touchdown to Marvin Harrison Jr. with 46 seconds left.",
-      "url": "https://sports.yahoo.com/nfl/articles/thursday-night-football-texans-score-043435016.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Thursday Night Football: Texans score late to beat Eagles 17-13",
       "description": "C.J. Stroud threw a 29-yard touchdown to Marvin Harrison Jr. with 46 seconds left.",
@@ -34,5 +28,5 @@
     "left"
   ],
   "hash": "5cc2a9af67e5fd74",
-  "queuedAt": "2026-12-25T06:00:06.846Z"
+  "queuedAt": "2026-12-25T15:11:56.796Z"
 }

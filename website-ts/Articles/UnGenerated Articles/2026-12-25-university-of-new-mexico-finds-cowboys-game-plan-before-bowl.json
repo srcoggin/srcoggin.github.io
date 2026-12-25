@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "University of New Mexico finds Cowboys' game plan before bowl game at The Ford Center",
-      "description": "The University of New Mexico beat Liberty 34-20 in the Frisco Bowl on Wednesday night.",
-      "url": "https://sports.yahoo.com/nfl/articles/university-mexico-finds-cowboys-game-031833270.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "University of New Mexico finds Cowboys' game plan before bowl game at The Ford Center",
       "description": "The University of New Mexico beat Liberty 34-20 in the Frisco Bowl on Wednesday night.",
@@ -33,5 +27,5 @@
     "night"
   ],
   "hash": "07dcb9f600abfa83",
-  "queuedAt": "2026-12-25T06:00:06.948Z"
+  "queuedAt": "2026-12-25T15:11:56.998Z"
 }
