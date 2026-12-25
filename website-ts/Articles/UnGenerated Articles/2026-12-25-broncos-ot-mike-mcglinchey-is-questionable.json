@@ -3,12 +3,6 @@
   "category": "injuries",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Broncos OT Mike McGlinchey is questionable",
-      "description": "Broncos right tackle Mike McGlinchey has a high-ankle sprain, but he returned to full participation in Thursday's practice.",
-      "url": "https://sports.yahoo.com/nfl/articles/broncos-ot-mike-mcglinchey-questionable-220923099.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Broncos OT Mike McGlinchey is questionable",
       "description": "Broncos right tackle Mike McGlinchey has a high-ankle sprain, but he returned to full participation in Thursday's practice.",
@@ -31,5 +25,5 @@
     "practice"
   ],
   "hash": "bcac8343dfc2c4ce",
-  "queuedAt": "2026-12-25T00:13:56.721Z"
+  "queuedAt": "2026-12-25T06:00:10.938Z"
 }

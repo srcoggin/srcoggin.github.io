@@ -3,12 +3,6 @@
   "category": "injuries",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Rams OLB Myles Garrett questionable",
-      "description": "Rams outside linebacker Myles Garrett (knee) returned to practice Thursday, getting in limited work ahead of Friday's game against the Seahawks.",
-      "url": "https://sports.yahoo.com/nfl/articles/rams-olb-myles-garrett-questionable-211418375.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Rams OLB Myles Garrett questionable",
       "description": "Rams outside linebacker Myles Garrett (knee) returned to practice Thursday, getting in limited work ahead of Friday's game against the Seahawks.",
@@ -36,5 +30,5 @@
     "seahawks"
   ],
   "hash": "259354ce1349d5b3",
-  "queuedAt": "2026-12-25T00:13:56.885Z"
+  "queuedAt": "2026-12-25T06:00:11.114Z"
 }

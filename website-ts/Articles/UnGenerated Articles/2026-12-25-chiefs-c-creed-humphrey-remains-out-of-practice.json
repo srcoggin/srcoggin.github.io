@@ -3,12 +3,6 @@
   "category": "injuries",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Chiefs C Creed Humphrey remains out of practice",
-      "description": "The Chiefs' injury report remained unchanged Thursday.",
-      "url": "https://sports.yahoo.com/nfl/articles/chiefs-c-creed-humphrey-remains-223345260.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Chiefs C Creed Humphrey remains out of practice",
       "description": "The Chiefs' injury report remained unchanged Thursday.",
@@ -29,5 +23,5 @@
     "thursday"
   ],
   "hash": "17d58e26e40f2d26",
-  "queuedAt": "2026-12-25T00:13:54.337Z"
+  "queuedAt": "2026-12-25T06:00:06.551Z"
 }
