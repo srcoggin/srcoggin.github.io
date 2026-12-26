@@ -1,11 +1,17 @@
 {
   "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
-  "category": "general",
+  "category": "superbowl",
   "sources": [
+    {
+      "name": "Yahoo Sports NFL",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
+      "description": "The Seahawks' win over the Rams puts the defending Super Bowl champions in Seattle in great shape to return to the playoffs, and leaves the preseason Super Bowl favorites in Los Angeles with almost no chance of making the playoffs.",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-2026-updated-104804877.html"
+    },
     {
       "name": "Pro Football Talk",
       "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
-      "description": "The Bills' last-minute win over the Broncos put Buffalo in a commanding position to earn the No. 1 seed in the AFC.",
+      "description": "The Seahawks' win over the Rams puts the defending Super Bowl champions in Seattle in great shape to return to the playoffs, and leaves the preseason Super Bowl favorites in Los Angeles with almost no chance of making the playoffs.",
       "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16"
     }
   ],
@@ -19,18 +25,29 @@
     "standings",
     "bracket",
     "tiebreakers",
-    "bills",
-    "lastminute",
+    "seahawks",
     "win",
     "over",
-    "broncos",
-    "put",
-    "buffalo",
-    "commanding",
-    "position",
-    "earn",
-    "seed"
+    "rams",
+    "puts",
+    "defending",
+    "super",
+    "bowl",
+    "champions",
+    "seattle",
+    "great",
+    "shape",
+    "return",
+    "playoffs",
+    "leaves",
+    "preseason",
+    "favorites",
+    "los",
+    "angeles",
+    "almost",
+    "chance",
+    "making"
   ],
-  "hash": "c25de2c81825c804",
-  "queuedAt": "2026-12-26T06:16:24.324Z"
+  "hash": "5fe0c0ba4a09c9fe",
+  "queuedAt": "2026-12-26T14:18:55.452Z"
 }

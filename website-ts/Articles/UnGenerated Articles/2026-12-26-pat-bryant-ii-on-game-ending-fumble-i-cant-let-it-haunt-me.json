@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Pat Bryant II on game-ending fumble: \"I can't let it haunt me\"",
-      "description": "Broncos receiver Pat Bryant II had a strong performance on Friday, catching 10 passes for 131 yards and a touchdown.",
-      "url": "https://sports.yahoo.com/nfl/articles/pat-bryant-ii-game-ending-040542124.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Pat Bryant II on game-ending fumble: \"I can't let it haunt me\"",
       "description": "Broncos receiver Pat Bryant II had a strong performance on Friday, catching 10 passes for 131 yards and a touchdown.",
@@ -35,5 +29,5 @@
     "touchdown"
   ],
   "hash": "7a09072d9a8ea3b4",
-  "queuedAt": "2026-12-26T06:16:24.672Z"
+  "queuedAt": "2026-12-26T14:19:03.113Z"
 }

@@ -3,12 +3,6 @@
   "category": "coaching",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "After Rams failed QB sneak, Jaxon Smith-Njigba scores to give Seahawks 17-10 lead",
-      "description": "Rams HC Sean McVay made a poor decision to sneak it with Matthew stafford deep in Rams territory and Los Angeles paid the price.",
-      "url": "https://sports.yahoo.com/nfl/articles/rams-failed-qb-sneak-jaxon-034031918.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "After Rams failed QB sneak, Jaxon Smith-Njigba scores to give Seahawks 17-10 lead",
       "description": "Rams HC Sean McVay made a poor decision to sneak it with Matthew stafford deep in Rams territory and Los Angeles paid the price.",
@@ -41,5 +35,5 @@
     "price"
   ],
   "hash": "00834d4b7a664132",
-  "queuedAt": "2026-12-26T06:16:24.799Z"
+  "queuedAt": "2026-12-26T14:19:03.286Z"
 }

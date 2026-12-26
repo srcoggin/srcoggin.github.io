@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Rams take advantage of Seahawks penalties, score for early 7-0 lead",
-      "description": "For the first time in 19 games, the Rams have scored a touchdown on their opening possession.",
-      "url": "https://sports.yahoo.com/nfl/articles/rams-advantage-seahawks-penalties-score-013213995.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Rams take advantage of Seahawks penalties, score for early 7-0 lead",
       "description": "For the first time in 19 games, the Rams have scored a touchdown on their opening possession.",
@@ -34,5 +28,5 @@
     "possession"
   ],
   "hash": "a937f34f95067480",
-  "queuedAt": "2026-12-26T06:16:25.022Z"
+  "queuedAt": "2026-12-26T14:19:03.706Z"
 }

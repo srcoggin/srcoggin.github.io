@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Zaire Franklin denies cheap shot on Kyle Monangai",
-      "description": "Friday's win by the Bears over the Packers came with a cost.",
-      "url": "https://sports.yahoo.com/nfl/articles/zaire-franklin-denies-cheap-shot-015430139.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Zaire Franklin denies cheap shot on Kyle Monangai",
       "description": "Friday's win by the Bears over the Packers came with a cost.",
@@ -32,5 +26,5 @@
     "cost"
   ],
   "hash": "7d2bd9852e434313",
-  "queuedAt": "2026-12-26T06:16:24.957Z"
+  "queuedAt": "2026-12-26T14:19:03.616Z"
 }

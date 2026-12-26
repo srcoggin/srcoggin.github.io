@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Packers clinch last place in NFC North for the first time since 2005",
-      "description": "The Packers could still finish the 2026 season with a playoff berth.",
-      "url": "https://sports.yahoo.com/nfl/articles/packers-clinch-last-place-nfc-034350384.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Packers clinch last place in NFC North for the first time since 2005",
       "description": "The Packers could still finish the 2026 season with a playoff berth.",
@@ -33,5 +27,5 @@
     "berth"
   ],
   "hash": "cb67489e8f55d1f7",
-  "queuedAt": "2026-12-26T06:16:24.737Z"
+  "queuedAt": "2026-12-26T14:19:03.208Z"
 }
