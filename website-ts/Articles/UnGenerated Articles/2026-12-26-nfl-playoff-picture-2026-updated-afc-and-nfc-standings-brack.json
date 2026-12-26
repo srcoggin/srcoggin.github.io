@@ -3,12 +3,6 @@
   "category": "superbowl",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
-      "description": "The Seahawks' win over the Rams puts the defending Super Bowl champions in Seattle in great shape to return to the playoffs, and leaves the preseason Super Bowl favorites in Los Angeles with almost no chance of making the playoffs.",
-      "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-2026-updated-104804877.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
       "description": "The Seahawks' win over the Rams puts the defending Super Bowl champions in Seattle in great shape to return to the playoffs, and leaves the preseason Super Bowl favorites in Los Angeles with almost no chance of making the playoffs.",
@@ -49,5 +43,5 @@
     "making"
   ],
   "hash": "5fe0c0ba4a09c9fe",
-  "queuedAt": "2026-12-26T14:18:55.452Z"
+  "queuedAt": "2026-12-26T22:43:40.132Z"
 }

@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Sean McVay: Rams' loss is on me, no excuse for the fourth down quarterback sneak I called",
-      "description": "McVay said the players were good enough to win on Christmas night, but he wasn't.",
-      "url": "https://sports.yahoo.com/nfl/articles/sean-mcvay-rams-loss-no-091702992.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Sean McVay: Rams' loss is on me, no excuse for the fourth down quarterback sneak I called",
       "description": "McVay said the players were good enough to win on Christmas night, but he wasn't.",
@@ -36,5 +30,5 @@
     "wasnt"
   ],
   "hash": "ea8b9f762d9a3654",
-  "queuedAt": "2026-12-26T14:18:56.719Z"
+  "queuedAt": "2026-12-26T22:43:46.069Z"
 }
