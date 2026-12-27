@@ -3,12 +3,6 @@
   "category": "injuries",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Anthony Richardson goes to locker room after fourth turnover, Bengals lead 34-16",
-      "description": "Richardson appeared to hurt his left elbow while losing a fumble.",
-      "url": "https://sports.yahoo.com/nfl/articles/anthony-richardson-colts-fourth-turnover-235540982.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Anthony Richardson goes to locker room after fourth turnover, Bengals lead 34-16",
       "description": "Richardson appeared to hurt his left elbow while losing a fumble.",
@@ -36,5 +30,5 @@
     "fumble"
   ],
   "hash": "e73820742ba6cbca",
-  "queuedAt": "2026-12-27T06:30:55.431Z"
+  "queuedAt": "2026-12-27T14:31:50.840Z"
 }

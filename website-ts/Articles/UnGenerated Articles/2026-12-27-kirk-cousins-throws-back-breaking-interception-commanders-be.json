@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Kirk Cousins throws back-breaking interception, Commanders beat Vikings 17-10",
-      "description": "Minnesota had a chance to at least tie the game late in the fourth quarter, but Cousins' poor pass allowed Washington to come away with a victory.",
-      "url": "https://sports.yahoo.com/nfl/articles/kirk-cousins-throws-back-breaking-042148310.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Kirk Cousins throws back-breaking interception, Commanders beat Vikings 17-10",
       "description": "Minnesota had a chance to at least tie the game late in the fourth quarter, but Cousins' poor pass allowed Washington to come away with a victory.",
@@ -41,5 +35,5 @@
     "victory"
   ],
   "hash": "c503997992bd416e",
-  "queuedAt": "2026-12-27T06:30:54.275Z"
+  "queuedAt": "2026-12-27T14:31:43.357Z"
 }
