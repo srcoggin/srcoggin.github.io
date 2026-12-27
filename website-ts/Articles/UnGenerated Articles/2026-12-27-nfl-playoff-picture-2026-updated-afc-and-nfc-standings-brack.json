@@ -5,14 +5,8 @@
     {
       "name": "Yahoo Sports NFL",
       "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
-      "description": "The Commanders are still alive in the NFC East race, and the Vikings are out of the NFC North race after Washington's win in Minnesota on Saturday.",
+      "description": "The Steelers, Patriots and Browns all lost on Sunday, raising the question of whether anyone wants to earn an AFC wild card berth.",
       "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-2026-updated-104804877.html"
-    },
-    {
-      "name": "Pro Football Talk",
-      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
-      "description": "The Commanders are still alive in the NFC East race, and the Vikings are out of the NFC North race after Washington's win in Minnesota on Saturday.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16"
     }
   ],
   "keywords": [
@@ -25,19 +19,21 @@
     "standings",
     "bracket",
     "tiebreakers",
-    "commanders",
-    "still",
-    "alive",
-    "east",
-    "race",
-    "vikings",
-    "out",
-    "north",
-    "washingtons",
-    "win",
-    "minnesota",
-    "saturday"
+    "steelers",
+    "patriots",
+    "browns",
+    "lost",
+    "sunday",
+    "raising",
+    "question",
+    "whether",
+    "anyone",
+    "wants",
+    "earn",
+    "wild",
+    "card",
+    "berth"
   ],
-  "hash": "4f80fd63ace871ec",
-  "queuedAt": "2026-12-27T14:31:42.567Z"
+  "hash": "e49b5d487c17c8ce",
+  "queuedAt": "2026-12-27T23:43:12.153Z"
 }
