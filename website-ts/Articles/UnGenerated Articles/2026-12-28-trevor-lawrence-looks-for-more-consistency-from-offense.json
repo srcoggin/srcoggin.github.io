@@ -3,12 +3,6 @@
   "category": "injuries",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Trevor Lawrence looks for more consistency from offense",
-      "description": "Jaguars quarterback Trevor Lawrence missed last week's game against the Texans with a concussion.",
-      "url": "https://sports.yahoo.com/nfl/articles/trevor-lawrence-looks-more-consistency-055702168.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Trevor Lawrence looks for more consistency from offense",
       "description": "Jaguars quarterback Trevor Lawrence missed last week's game against the Texans with a concussion.",
@@ -31,5 +25,5 @@
     "concussion"
   ],
   "hash": "70c4e882741965c9",
-  "queuedAt": "2026-12-28T06:20:58.769Z"
+  "queuedAt": "2026-12-28T17:00:41.959Z"
 }
