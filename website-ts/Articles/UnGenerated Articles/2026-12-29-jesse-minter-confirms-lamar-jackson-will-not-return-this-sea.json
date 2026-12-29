@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Jesse Minter confirms Lamar Jackson will not return this season",
-      "description": "Lamar Jackson has played only five games this season.",
-      "url": "https://sports.yahoo.com/nfl/articles/jesse-minter-confirms-lamar-jackson-022938808.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Jesse Minter confirms Lamar Jackson will not return this season",
       "description": "Lamar Jackson has played only five games this season.",
@@ -28,5 +22,5 @@
     "games"
   ],
   "hash": "80f135955af1a982",
-  "queuedAt": "2026-12-29T03:02:00.318Z"
+  "queuedAt": "2026-12-29T16:02:28.144Z"
 }
