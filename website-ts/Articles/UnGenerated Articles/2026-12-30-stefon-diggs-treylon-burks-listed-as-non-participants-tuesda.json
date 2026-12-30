@@ -3,12 +3,6 @@
   "category": "injuries",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Stefon Diggs, Treylon Burks listed as non-participants Tuesday",
-      "description": "The Commanders did not practice Tuesday, but they were required to release an estimated injury report ahead of Saturday's game against the Jaguars.",
-      "url": "https://sports.yahoo.com/nfl/articles/stefon-diggs-treylon-burks-listed-023107898.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Stefon Diggs, Treylon Burks listed as non-participants Tuesday",
       "description": "The Commanders did not practice Tuesday, but they were required to release an estimated injury report ahead of Saturday's game against the Jaguars.",
@@ -37,5 +31,5 @@
     "jaguars"
   ],
   "hash": "f0d51671b5d29b10",
-  "queuedAt": "2026-12-30T06:25:47.138Z"
+  "queuedAt": "2026-12-30T15:16:01.816Z"
 }

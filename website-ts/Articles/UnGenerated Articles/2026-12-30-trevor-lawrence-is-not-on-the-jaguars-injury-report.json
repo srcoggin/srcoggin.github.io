@@ -3,12 +3,6 @@
   "category": "injuries",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Trevor Lawrence is not on the Jaguars' injury report",
-      "description": "Trevor Lawrence is not on the Jaguars' first injury report of the week.",
-      "url": "https://sports.yahoo.com/nfl/articles/trevor-lawrence-not-jaguars-injury-020743497.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Trevor Lawrence is not on the Jaguars' injury report",
       "description": "Trevor Lawrence is not on the Jaguars' first injury report of the week.",
@@ -24,5 +18,5 @@
     "first"
   ],
   "hash": "b73b2de01ac6343b",
-  "queuedAt": "2026-12-30T06:25:47.193Z"
+  "queuedAt": "2026-12-30T15:16:01.889Z"
 }

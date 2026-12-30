@@ -3,18 +3,6 @@
   "category": "injuries",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Chargers place DL Teair Tart on IR",
-      "description": "The Chargers placed defensive lineman Teair Tart on injured reserve Tuesday, the team announced.",
-      "url": "https://sports.yahoo.com/nfl/articles/chargers-place-dl-teair-tart-234140624.html"
-    },
-    {
-      "name": "Yahoo Sports NFL",
-      "title": "Falcons place DB Billy Bowman on IR",
-      "description": "The Falcons placed defensive back Billy Bowman on injured reserve, the team announced Tuesday.",
-      "url": "https://sports.yahoo.com/nfl/articles/falcons-place-db-billy-bowman-230634071.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Chargers place DL Teair Tart on IR",
       "description": "The Chargers placed defensive lineman Teair Tart on injured reserve Tuesday, the team announced.",
@@ -45,5 +33,5 @@
     "back"
   ],
   "hash": "c5a346dbab16f630",
-  "queuedAt": "2026-12-30T06:25:47.012Z"
+  "queuedAt": "2026-12-30T15:16:00.903Z"
 }

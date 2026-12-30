@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "No audience numbers have emerged for Week 16",
-      "description": "Much was made about the NFL's first ever five-day stretch of football — Thursday through Monday, with eight standalone games and 49ers-Chiefs leading the 4:25 p.m.",
-      "url": "https://sports.yahoo.com/sports-business/articles/no-audience-numbers-emerged-week-005522412.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "No audience numbers have emerged for Week 16",
       "description": "Much was made about the NFL's first ever five-day stretch of football — Thursday through Monday, with eight standalone games and 49ers-Chiefs leading the 4:25 p.m.",
@@ -37,5 +31,5 @@
     "425"
   ],
   "hash": "b3f4754e383275f5",
-  "queuedAt": "2026-12-30T06:25:48.326Z"
+  "queuedAt": "2026-12-30T15:16:08.667Z"
 }
