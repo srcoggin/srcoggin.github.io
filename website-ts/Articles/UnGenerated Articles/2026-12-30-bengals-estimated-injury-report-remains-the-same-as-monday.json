@@ -3,12 +3,6 @@
   "category": "injuries",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Bengals' estimated injury report remains the same as Monday",
-      "description": "The Bengals' estimated injury report Tuesday didn't change from Monday.",
-      "url": "https://sports.yahoo.com/nfl/articles/bengals-estimated-injury-report-remains-221123385.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Bengals' estimated injury report remains the same as Monday",
       "description": "The Bengals' estimated injury report Tuesday didn't change from Monday.",
@@ -27,5 +21,5 @@
     "change"
   ],
   "hash": "a938a088d873f26f",
-  "queuedAt": "2026-12-30T00:18:36.859Z"
+  "queuedAt": "2026-12-30T06:25:48.098Z"
 }

@@ -3,12 +3,6 @@
   "category": "injuries",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "J.J. McCarthy may not need surgery on fractured thumb",
-      "description": "HC John Harbaugh said McCarthy would be out for a few weeks, but potentially could return for the postseason.",
-      "url": "https://sports.yahoo.com/nfl/articles/j-j-mccarthy-may-not-205722403.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "J.J. McCarthy may not need surgery on fractured thumb",
       "description": "HC John Harbaugh said McCarthy would be out for a few weeks, but potentially could return for the postseason.",
@@ -31,5 +25,5 @@
     "postseason"
   ],
   "hash": "1182f8c4ce806f8f",
-  "queuedAt": "2026-12-30T00:18:38.377Z"
+  "queuedAt": "2026-12-30T06:25:52.021Z"
 }

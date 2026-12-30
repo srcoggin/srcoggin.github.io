@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Jaguars sign OL Michael Jordan, place LB Dennis Gardeck on IR",
-      "description": "Needing some depth, the Jaguars have added an offensive lineman.",
-      "url": "https://sports.yahoo.com/nfl/articles/jaguars-sign-ol-michael-jordan-211021557.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Jaguars sign OL Michael Jordan, place LB Dennis Gardeck on IR",
       "description": "Needing some depth, the Jaguars have added an offensive lineman.",
@@ -30,5 +24,5 @@
     "lineman"
   ],
   "hash": "ab4e8f93d2eb429b",
-  "queuedAt": "2026-12-30T00:18:38.324Z"
+  "queuedAt": "2026-12-30T06:25:51.956Z"
 }
