@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Mike Evans, Deebo Samuel did not practice Wednesday",
-      "description": "The 49ers played without wide receivers Mike Evans and Deebo Samuel in last Sunday's loss to the Chiefs and both players remained out of practice on Wednesday.",
-      "url": "https://sports.yahoo.com/nfl/articles/mike-evans-deebo-samuel-did-231836069.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Mike Evans, Deebo Samuel did not practice Wednesday",
       "description": "The 49ers played without wide receivers Mike Evans and Deebo Samuel in last Sunday's loss to the Chiefs and both players remained out of practice on Wednesday.",
@@ -37,5 +31,5 @@
     "out"
   ],
   "hash": "01c3986ef7227510",
-  "queuedAt": "2026-12-31T01:32:14.591Z"
+  "queuedAt": "2026-12-31T07:05:42.034Z"
 }

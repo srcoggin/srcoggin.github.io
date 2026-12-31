@@ -3,6 +3,18 @@
   "category": "injuries",
   "sources": [
     {
+      "name": "Yahoo Sports NFL",
+      "title": "Packers place OG Aaron Banks on IR",
+      "description": "The Packers placed offensive guard Aaron Banks on injured reserve, the team announced Wednesday.",
+      "url": "https://sports.yahoo.com/nfl/articles/packers-place-og-aaron-banks-013334580.html"
+    },
+    {
+      "name": "Pro Football Talk",
+      "title": "Packers place OG Aaron Banks on IR",
+      "description": "The Packers placed offensive guard Aaron Banks on injured reserve, the team announced Wednesday.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-place-og-aaron-banks-on-ir"
+    },
+    {
       "name": "Pro Football Talk",
       "title": "Cardinals place C Jon Gaines II on injured reserve",
       "description": "The Cardinals placed offensive lineman Jon Gaines II on injured reserve Wednesday, the team announced.",
@@ -10,18 +22,22 @@
     }
   ],
   "keywords": [
-    "cardinals",
+    "packers",
     "place",
-    "jon",
-    "gaines",
-    "injured",
-    "reserve",
+    "aaron",
+    "banks",
     "placed",
     "offensive",
-    "lineman",
+    "guard",
+    "injured",
+    "reserve",
+    "announced",
     "wednesday",
-    "announced"
+    "cardinals",
+    "jon",
+    "gaines",
+    "lineman"
   ],
-  "hash": "25e57a594ba7aa51",
-  "queuedAt": "2026-12-31T01:32:14.272Z"
+  "hash": "884be825d30ff871",
+  "queuedAt": "2026-12-31T07:05:34.040Z"
 }
