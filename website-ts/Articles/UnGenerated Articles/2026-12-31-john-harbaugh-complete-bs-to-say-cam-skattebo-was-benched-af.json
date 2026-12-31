@@ -3,12 +3,6 @@
   "category": "coaching",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "John Harbaugh: \"Complete BS\" to say Cam Skattebo was benched after sideline incident",
-      "description": "Giants coach John Harbaugh continues to deny any connection between a Monday night sideline conversation with running back Cam Skattebo and Skattebo's limited usage over the balance of the game against the Lions.",
-      "url": "https://sports.yahoo.com/nfl/articles/john-harbaugh-complete-bs-cam-031152887.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "John Harbaugh: \"Complete BS\" to say Cam Skattebo was benched after sideline incident",
       "description": "Giants coach John Harbaugh continues to deny any connection between a Monday night sideline conversation with running back Cam Skattebo and Skattebo's limited usage over the balance of the game against the Lions.",
@@ -45,5 +39,5 @@
     "lions"
   ],
   "hash": "c875caf6396abb34",
-  "queuedAt": "2026-12-31T07:05:35.706Z"
+  "queuedAt": "2026-12-31T15:18:45.724Z"
 }

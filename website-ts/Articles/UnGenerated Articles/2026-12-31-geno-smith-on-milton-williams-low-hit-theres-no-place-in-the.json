@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Geno Smith on Milton Williams' low hit: There's no place in the game for that",
-      "description": "Patriots defensive tackle Milton Williams insists he isn't a dirty player.",
-      "url": "https://sports.yahoo.com/nfl/articles/geno-smith-milton-williams-low-024741693.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Geno Smith on Milton Williams' low hit: There's no place in the game for that",
       "description": "Patriots defensive tackle Milton Williams insists he isn't a dirty player.",
@@ -33,5 +27,5 @@
     "dirty"
   ],
   "hash": "e9551d7d22b72cdf",
-  "queuedAt": "2026-12-31T07:05:35.788Z"
+  "queuedAt": "2026-12-31T15:18:46.151Z"
 }

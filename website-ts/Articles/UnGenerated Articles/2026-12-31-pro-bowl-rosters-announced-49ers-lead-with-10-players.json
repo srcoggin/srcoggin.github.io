@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Pro Bowl rosters announced: 49ers lead with 10 players",
-      "description": "Jaguars CB Travis Hunter, Jets OLB David Bailey and Bears QB Caleb Williams are among the first-time Pro Bowlers.",
-      "url": "https://sports.yahoo.com/nfl/articles/pro-bowl-rosters-announced-49ers-033821734.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Pro Bowl rosters announced: 49ers lead with 10 players",
       "description": "Jaguars CB Travis Hunter, Jets OLB David Bailey and Bears QB Caleb Williams are among the first-time Pro Bowlers.",
@@ -38,5 +32,5 @@
     "bowlers"
   ],
   "hash": "8e911ced247f4b05",
-  "queuedAt": "2026-12-31T07:05:34.145Z"
+  "queuedAt": "2026-12-31T15:18:40.087Z"
 }

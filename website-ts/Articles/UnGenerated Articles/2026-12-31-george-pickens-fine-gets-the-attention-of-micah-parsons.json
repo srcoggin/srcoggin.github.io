@@ -3,12 +3,6 @@
   "category": "draft",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "George Pickens fine gets the attention of Micah Parsons",
-      "description": "Parsons relents in his reasoning for not talking to reporters.",
-      "url": "https://sports.yahoo.com/nfl/articles/george-pickens-fine-gets-attention-020731589.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "George Pickens fine gets the attention of Micah Parsons",
       "description": "Parsons relents in his reasoning for not talking to reporters.",
@@ -30,5 +24,5 @@
     "reporters"
   ],
   "hash": "95b4f93fba3ccf90",
-  "queuedAt": "2026-12-31T07:05:34.232Z"
+  "queuedAt": "2026-12-31T15:18:39.892Z"
 }
