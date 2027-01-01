@@ -3,22 +3,10 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Thursday Night Football: Bud Dupree officially active, will make his Bengals debut",
-      "description": "The Bengals elevated defensive lineman Bud Dupree for Thursday Night Football.",
-      "url": "https://sports.yahoo.com/nfl/articles/thursday-night-football-bud-dupree-000309480.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Thursday Night Football: Bud Dupree officially active, will make his Bengals debut",
       "description": "The Bengals elevated defensive lineman Bud Dupree for Thursday Night Football.",
       "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-bud-dupree-officially-active-will-make-his-bengals-debut"
-    },
-    {
-      "name": "Pro Football Talk",
-      "title": "Bengals elevate Bud Dupree for Thursday vs. Ravens",
-      "description": "Bud Dupree is set to make his Bengals debut on Thursday night.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-elevate-bud-dupree-for-thursday-vs-ravens"
     }
   ],
   "keywords": [
@@ -34,11 +22,8 @@
     "debut",
     "elevated",
     "defensive",
-    "lineman",
-    "elevate",
-    "ravens",
-    "set"
+    "lineman"
   ],
   "hash": "8e0d098f92127389",
-  "queuedAt": "2027-01-01T07:17:14.379Z"
+  "queuedAt": "2027-01-01T16:00:52.289Z"
 }

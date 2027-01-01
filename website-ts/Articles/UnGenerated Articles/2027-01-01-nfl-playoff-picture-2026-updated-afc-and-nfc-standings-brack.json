@@ -1,12 +1,12 @@
 {
-  "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
-  "category": "superbowl",
+  "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 17",
+  "category": "general",
   "sources": [
     {
       "name": "Pro Football Talk",
-      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
-      "description": "The Lions beat the Giants on Monday night, setting up a Lions-Bears NFC North championship game next week, and leaving the Giants only a game ahead in the NFC East.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16"
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 17",
+      "description": "Week 17 started in Cincinnati, where the Bengals clinched the AFC North by beating the Ravens.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-17"
     }
   ],
   "keywords": [
@@ -19,20 +19,14 @@
     "standings",
     "bracket",
     "tiebreakers",
-    "lions",
-    "beat",
-    "giants",
-    "monday",
-    "night",
-    "setting",
-    "lionsbears",
+    "started",
+    "cincinnati",
+    "bengals",
+    "clinched",
     "north",
-    "championship",
-    "next",
-    "leaving",
-    "ahead",
-    "east"
+    "beating",
+    "ravens"
   ],
-  "hash": "48133efde75956a3",
-  "queuedAt": "2027-01-01T00:45:52.611Z"
+  "hash": "875a65129fc0b4c1",
+  "queuedAt": "2027-01-01T16:00:52.226Z"
 }

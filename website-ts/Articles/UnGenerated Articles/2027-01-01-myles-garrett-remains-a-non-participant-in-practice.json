@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Myles Garrett remains a non-participant in practice",
-      "description": "Rams outside linebacker Myles Garrett (knee) missed practice again Thursday.",
-      "url": "https://sports.yahoo.com/nfl/articles/myles-garrett-remains-non-participant-004015313.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Myles Garrett remains a non-participant in practice",
       "description": "Rams outside linebacker Myles Garrett (knee) missed practice again Thursday.",
@@ -29,5 +23,5 @@
     "thursday"
   ],
   "hash": "46f1f9df5929777c",
-  "queuedAt": "2027-01-01T07:17:15.761Z"
+  "queuedAt": "2027-01-01T16:00:58.789Z"
 }

@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Ravens take 24-20 lead on Bengals",
-      "description": "The Bengals opened the second half with a field goal after Andrei Iosivas' 27-yard touchdown was overturned by replay.",
-      "url": "https://sports.yahoo.com/nfl/articles/ravens-24-20-lead-bengals-032052149.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Ravens take 24-20 lead on Bengals",
       "description": "The Bengals opened the second half with a field goal after Andrei Iosivas' 27-yard touchdown was overturned by replay.",
@@ -34,5 +28,5 @@
     "replay"
   ],
   "hash": "42be355ab8d1e5fc",
-  "queuedAt": "2027-01-01T07:17:15.538Z"
+  "queuedAt": "2027-01-01T16:00:58.437Z"
 }

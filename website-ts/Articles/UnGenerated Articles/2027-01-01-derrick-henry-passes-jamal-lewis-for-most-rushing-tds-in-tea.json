@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Derrick Henry passes Jamal Lewis for most rushing TDs in team history",
-      "description": "Derrick Henry was stopped on fourth down on the Ravens' first drive.",
-      "url": "https://sports.yahoo.com/nfl/articles/derrick-henry-passes-jamal-lewis-020637503.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Derrick Henry passes Jamal Lewis for most rushing TDs in team history",
       "description": "Derrick Henry was stopped on fourth down on the Ravens' first drive.",
@@ -32,5 +26,5 @@
     "drive"
   ],
   "hash": "dc89e8acbd3fa7c6",
-  "queuedAt": "2027-01-01T07:17:15.611Z"
+  "queuedAt": "2027-01-01T16:00:58.580Z"
 }
