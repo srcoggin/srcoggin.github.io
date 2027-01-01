@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Josh Jacobs did not practice on Thursday",
-      "description": "The Packers were missing running back Josh Jacobs at their first practice ahead of Monday night's game against the Texans.",
-      "url": "https://sports.yahoo.com/nfl/articles/josh-jacobs-did-not-practice-222514988.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Josh Jacobs did not practice on Thursday",
       "description": "The Packers were missing running back Josh Jacobs at their first practice ahead of Monday night's game against the Texans.",
@@ -33,5 +27,5 @@
     "texans"
   ],
   "hash": "d91b79b43fdb7c9e",
-  "queuedAt": "2027-01-01T00:45:53.150Z"
+  "queuedAt": "2027-01-01T07:17:21.215Z"
 }

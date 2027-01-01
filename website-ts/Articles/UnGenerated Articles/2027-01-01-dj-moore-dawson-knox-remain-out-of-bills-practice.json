@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "DJ Moore, Dawson Knox remain out of Bills' practice",
-      "description": "Bills wide receiver DJ Moore (knee) remained a non-participant in Thursday's practice.",
-      "url": "https://sports.yahoo.com/nfl/articles/dj-moore-dawson-knox-remain-220456170.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "DJ Moore, Dawson Knox remain out of Bills' practice",
       "description": "Bills wide receiver DJ Moore (knee) remained a non-participant in Thursday's practice.",
@@ -31,5 +25,5 @@
     "thursdays"
   ],
   "hash": "ed8eb5416d718da9",
-  "queuedAt": "2027-01-01T00:45:53.311Z"
+  "queuedAt": "2027-01-01T07:17:21.426Z"
 }

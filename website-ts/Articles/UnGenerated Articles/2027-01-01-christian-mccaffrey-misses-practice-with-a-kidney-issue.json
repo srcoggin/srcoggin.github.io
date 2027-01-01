@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Christian McCaffrey misses practice with a kidney issue",
-      "description": "49ers running back Christian McCaffrey took a rest day on Wednesday, but he remained out of practice on Thursday for a different reason.",
-      "url": "https://sports.yahoo.com/nfl/articles/christian-mccaffrey-misses-practice-kidney-224437821.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Christian McCaffrey misses practice with a kidney issue",
       "description": "49ers running back Christian McCaffrey took a rest day on Wednesday, but he remained out of practice on Thursday for a different reason.",
@@ -36,5 +30,5 @@
     "reason"
   ],
   "hash": "92f03a797a591b12",
-  "queuedAt": "2027-01-01T00:45:52.989Z"
+  "queuedAt": "2027-01-01T07:17:21.077Z"
 }

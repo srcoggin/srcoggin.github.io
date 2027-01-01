@@ -3,12 +3,6 @@
   "category": "injuries",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Jahmyr Gibbs did not practice on Thursday due to ankle injury",
-      "description": "There is some more clarity on Jahmyr Gibbs’ absence from Thursday’s practice.",
-      "url": "https://sports.yahoo.com/nfl/articles/jahmyr-gibbs-did-not-practice-221553094.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Jahmyr Gibbs did not practice on Thursday due to ankle injury",
       "description": "There is some more clarity on Jahmyr Gibbs’ absence from Thursday’s practice.",
@@ -28,5 +22,5 @@
     "thursdays"
   ],
   "hash": "5be5e6d7b6df1b92",
-  "queuedAt": "2027-01-01T00:45:53.232Z"
+  "queuedAt": "2027-01-01T07:17:21.292Z"
 }
