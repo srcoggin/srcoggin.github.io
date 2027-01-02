@@ -3,12 +3,6 @@
   "category": "general",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Mike Macdonald on Byron Murphy II Pro Bowl snub: \"He's deserving\"",
-      "description": "Seahawks defensive tackle Byron Murphy II was \"pissed off\" that he didn't make the NFC Pro Bowl roster.",
-      "url": "https://sports.yahoo.com/nfl/articles/mike-macdonald-byron-murphy-ii-004107929.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Mike Macdonald on Byron Murphy II Pro Bowl snub: \"He's deserving\"",
       "description": "Seahawks defensive tackle Byron Murphy II was \"pissed off\" that he didn't make the NFC Pro Bowl roster.",
@@ -37,5 +31,5 @@
     "roster"
   ],
   "hash": "bb9c40d38a997966",
-  "queuedAt": "2027-01-02T06:21:38.065Z"
+  "queuedAt": "2027-01-02T14:50:54.535Z"
 }

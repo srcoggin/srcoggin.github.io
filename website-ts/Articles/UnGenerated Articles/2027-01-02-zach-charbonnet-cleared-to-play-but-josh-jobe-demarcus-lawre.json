@@ -3,12 +3,6 @@
   "category": "injuries",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Zach Charbonnet cleared to play, but Josh Jobe, DeMarcus Lawrence ruled out",
-      "description": "Seahawks running back Zach Charbonnet has cleared concussion protocol.",
-      "url": "https://sports.yahoo.com/nfl/articles/zach-charbonnet-cleared-play-josh-215910333.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Zach Charbonnet cleared to play, but Josh Jobe, DeMarcus Lawrence ruled out",
       "description": "Seahawks running back Zach Charbonnet has cleared concussion protocol.",
@@ -33,5 +27,5 @@
     "protocol"
   ],
   "hash": "e886a75efcaddf4e",
-  "queuedAt": "2027-01-02T06:21:38.220Z"
+  "queuedAt": "2027-01-02T14:50:55.051Z"
 }

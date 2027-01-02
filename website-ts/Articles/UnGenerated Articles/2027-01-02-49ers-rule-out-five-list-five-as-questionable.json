@@ -3,12 +3,6 @@
   "category": "injuries",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "49ers rule out five, list five as questionable",
-      "description": "The 49ers ruled out five players for Sunday's game against the Eagles.",
-      "url": "https://sports.yahoo.com/nfl/articles/49ers-rule-five-list-five-221802996.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "49ers rule out five, list five as questionable",
       "description": "The 49ers ruled out five players for Sunday's game against the Eagles.",
@@ -29,5 +23,5 @@
     "eagles"
   ],
   "hash": "e19ca12154a36d23",
-  "queuedAt": "2027-01-02T06:21:38.123Z"
+  "queuedAt": "2027-01-02T14:50:54.715Z"
 }

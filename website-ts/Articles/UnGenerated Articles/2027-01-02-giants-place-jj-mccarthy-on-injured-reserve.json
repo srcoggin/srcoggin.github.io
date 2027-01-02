@@ -3,10 +3,10 @@
   "category": "injuries",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
+      "name": "Pro Football Talk",
       "title": "Giants place J.J. McCarthy on injured reserve",
-      "description": "The Giants made room on the roster for Carson Wentz by placing J.J. McCarthy on injured reserve.",
-      "url": "https://sports.yahoo.com/nfl/articles/giants-place-j-j-mccarthy-001622067.html"
+      "description": "The Giants are going to have to go on an extended playoff run in order for J.J.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-place-j-j-mccarthy-on-injured-reserve"
     }
   ],
   "keywords": [
@@ -15,13 +15,12 @@
     "mccarthy",
     "injured",
     "reserve",
-    "made",
-    "room",
-    "roster",
-    "carson",
-    "wentz",
-    "placing"
+    "going",
+    "extended",
+    "playoff",
+    "run",
+    "order"
   ],
-  "hash": "1ef7dd5111efe382",
-  "queuedAt": "2027-01-02T06:21:38.832Z"
+  "hash": "1a30a8ab03a4145e",
+  "queuedAt": "2027-01-02T14:50:55.130Z"
 }

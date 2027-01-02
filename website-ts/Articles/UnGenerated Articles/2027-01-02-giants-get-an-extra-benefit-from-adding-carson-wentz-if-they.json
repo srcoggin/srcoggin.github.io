@@ -3,12 +3,6 @@
   "category": "superbowl",
   "sources": [
     {
-      "name": "Yahoo Sports NFL",
-      "title": "Giants get an extra benefit from adding Carson Wentz, if they face Vikings in postseason",
-      "description": "After adding quarterback Kirk Cousins following Week 9, the Vikings carried four quarterbacks on the 53-man roster for seven weeks.",
-      "url": "https://sports.yahoo.com/nfl/articles/giants-extra-benefit-adding-carson-221514556.html"
-    },
-    {
       "name": "Pro Football Talk",
       "title": "Giants get an extra benefit from adding Carson Wentz, if they face Vikings in postseason",
       "description": "After adding quarterback Kirk Cousins following Week 9, the Vikings carried four quarterbacks on the 53-man roster for seven weeks.",
@@ -40,5 +34,5 @@
     "weeks"
   ],
   "hash": "bb38058153ff5b11",
-  "queuedAt": "2027-01-02T06:21:38.171Z"
+  "queuedAt": "2027-01-02T14:50:54.880Z"
 }
