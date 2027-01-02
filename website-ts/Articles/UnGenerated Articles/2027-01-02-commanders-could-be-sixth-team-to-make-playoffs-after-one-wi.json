@@ -3,6 +3,12 @@
   "category": "superbowl",
   "sources": [
     {
+      "name": "Yahoo Sports NFL",
+      "title": "Commanders could be sixth team to make playoffs after one win in first six weeks of season",
+      "description": "The Commanders remain very much alive in the race for the NFC East crown.",
+      "url": "https://sports.yahoo.com/nfl/articles/commanders-could-sixth-team-playoffs-011245305.html"
+    },
+    {
       "name": "Pro Football Talk",
       "title": "Commanders could be sixth team to make playoffs after one win in first six weeks of season",
       "description": "The Commanders remain very much alive in the race for the NFC East crown.",
@@ -28,5 +34,5 @@
     "crown"
   ],
   "hash": "dbd4564239bffb78",
-  "queuedAt": "2027-01-02T01:16:00.164Z"
+  "queuedAt": "2027-01-02T06:21:37.992Z"
 }
